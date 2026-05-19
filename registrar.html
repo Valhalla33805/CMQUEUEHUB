@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CM QueueHub - Registrar Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+body { min-height:100vh; display:flex; justify-content:center; align-items:center; background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('background2.jpg') no-repeat center center/cover; overflow: hidden; position: relative; }
+
+/* Animated background orbs for that premium tech feel */
+.bg-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.15; z-index: 0; animate: float 10s infinite ease-in-out; }
+.orb-1 { width: 300px; height: 300px; background: #ffd700; top: 10%; left: 15%; animation-duration: 12s; }
+.orb-2 { width: 400px; height: 400px; background: #a8e6a3; bottom: 10%; right: 15%; animation-duration: 8s; }
+
+.container { text-align:center; background:rgba(255,255,255,0.12); backdrop-filter:blur(20px); border: 1px solid rgba(255,255,255,0.1); padding:50px 40px; border-radius:25px; width:90%; max-width:500px; box-shadow:0 15px 40px rgba(0,0,0,0.4); color:white; z-index: 1; position: relative; }
+
+.icon-box { font-size: 75px; margin-bottom: 20px; display: inline-block; animation: pulse 2.5s infinite ease-in-out; }
+h1 { color:#d4f5d4; font-size: 32px; margin-bottom:10px; font-weight: 700; tracking-spacing: 0.5px; }
+.dept { color:#ffd700; font-size:16px; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; margin-bottom: 25px; }
+
+/* The Coming Soon Badge */
+.badge-container { margin: 20px 0 35px; }
+.cs-badge { font-size: 24px; font-weight: 700; color: #ffffff; background: linear-gradient(45deg, #0f9b0f, #2196f3); padding: 12px 35px; border-radius: 50px; display: inline-block; box-shadow: 0 0 25px rgba(33, 150, 243, 0.4); letter-spacing: 1px; animation: glow 2s infinite alternate; }
+
+p { color:#ddd; font-size:15px; line-height:1.6; margin-bottom:30px; max-width: 380px; margin-left: auto; margin-right: auto; }
+.back { color:#a8e6a3; text-decoration:none; border:2px solid rgba(168,230,163,0.5); padding:12px 30px; border-radius:25px; transition:0.3s; display:inline-block; font-weight:500; font-size:15px; }
+.back:hover { background:rgba(168,230,163,0.2); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(168,230,163,0.2); }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-30px) scale(1.1); }
+}
+@keyframes pulse {
+    0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0px rgba(255,215,0,0)); }
+    50% { transform: scale(1.08); filter: drop-shadow(0 0 15px rgba(255,215,0,0.6)); }
+}
+@keyframes glow {
+    0% { box-shadow: 0 0 15px rgba(33, 150, 243, 0.3); }
+    100% { box-shadow: 0 0 30px rgba(15, 155, 15, 0.6); }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-orb orb-1"></div>
+<div class="bg-orb orb-2"></div>
+
+<div class="container">
+    <div class="icon-box">📚</div>
+    <h1>Registrar Portal</h1>
+    <div class="dept">College of Maasin</div>
+    
+    <div class="badge-container">
+        <div class="cs-badge">COMING SOON</div>
+    </div>
+    
+    <p>We are currently establishing the cloud synchronization framework paths for student transcripts, enrollment, and record clearances.</p>
+    
+    <a href="index.html" class="back">← Return to Dashboard</a>
+</div>
+
+</body>
+</html>
